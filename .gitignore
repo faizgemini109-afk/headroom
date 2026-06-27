@@ -106,8 +106,6 @@ pytest_cache/
 *.pot
 
 # Environments
-.env
-.env.*
 !.env.act.example
 !.env.example
 .venv
@@ -130,7 +128,6 @@ api_keys.txt
 
 # IDE and editors
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -253,3 +250,8 @@ uv.lock
 /headroom/_core.*.so
 /headroom/_core.so
 .tokensave
+config.bat
+node_modules
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
